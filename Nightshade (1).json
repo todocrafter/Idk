@@ -1,0 +1,311 @@
+{
+  "name": "Midnight Rose",
+  "description": "Idk man",
+  "version": "0.1",
+  "authors": [
+    {
+      "name": "Todocraft :3",
+      "id": "1376698758187712562"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_ACCENT": [
+      "#E787FF"
+    ],
+    "BACKGROUND_BRAND": [
+      "#E787FF"
+    ],
+    "MENTION_FOREGROUND": [
+      "#E787FF"
+    ],
+    "TEXT_LINK": [
+      "#E787FF"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#E787FF"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#C0A1FF"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#E787FF"
+    ],
+    "CHANNEL_ICON": [
+      "#E787FF"
+    ],
+    "HEADER_SECONDARY": [
+      "#E787FF"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#E787FF"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#E787FF"
+    ],
+    "TEXT_MUTED": [
+      "#E787FF"
+    ],
+    "ANDROID_NAVIGATION_SCRIM_BACKGROUND": [
+      "#F3BDFF"
+    ],
+    "CHAT_BACKGROUND": [
+      "#F3BDFF"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#F3BDFF"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#F3BDFF"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#F3BDFF"
+    ],
+    "HOME_BACKGROUND": [
+      "#F3BDFF"
+    ],
+    "STATUS_DANGER_TEXT": [
+      "#F3BDFF"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#FCABFF"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#FCABFF"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#FCABFF"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#FCABFF"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#FCABFF"
+    ],
+    "BACKGROUND_SURFACE_RAISED": [
+      "#FCABFF"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#FCABFF"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#FCABFF"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#FCABFF"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#FCABFF"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#FCABFF"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#FCABFF"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#FCABFF"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#FCABFF"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#FCABFF"
+    ],
+    "EMBED_BACKGROUND": [
+      "#FCABFF"
+    ],
+    "INPUT_BACKGROUND_DEFAULT": [
+      "#FCABFF"
+    ],
+    "KEYBOARD": [
+      "#FCABFF"
+    ],
+    "PANEL_BG": [
+      "#FCABFF"
+    ],
+    "POLLS_NORMAL_FILL_HOVER": [
+      "#FCABFF"
+    ],
+    "POLLS_NORMAL_IMAGE_BACKGROUND": [
+      "#FCABFF"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#FCABFF"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND_PRESSED": [
+      "#FCABFF"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+      "#FCABFF"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#FCABFF"
+    ],
+    "REDESIGN_BUTTON_TERTIARY_BACKGROUND": [
+      "#FCABFF"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#FCABFF"
+    ],
+    "HEADER_PRIMARY": [
+      "#EAB8FF"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#EAB8FF"
+    ],
+    "INTERACTIVE_TEXT_DEFAULT": [
+      "#EAB8FF"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#EAB8FF"
+    ],
+    "TEXT_DEFAULT": [
+      "#EAB8FF"
+    ],
+    "TEXT_NORMAL": [
+      "#EAB8FF"
+    ],
+    "TEXT_PRIMARY": [
+      "#EAB8FF"
+    ],
+    "TEXT_STRONG": [
+      "#EAB8FF"
+    ],
+    "ANDROID_RIPPLE": [
+      "#5b2a82"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "rgba(114,0,0,0.1)"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "rgba(170,0,0,0.1)"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#FFFFFF0D"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#FFFFFF12"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#FFFFFF14"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#FFFFFF0F"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#FFFFFF1A"
+    ],
+    "BACKGROUND_MODIFIER_ACCEPT": [
+      "#43b58133"
+    ],
+    "BACKGROUND_MODIFIER_ACCEPT_HOVER": [
+      "#43b5814d"
+    ],
+    "BACKGROUND_MOD_MUTED": [
+      "#121214"
+    ],
+    "BG_BACKDROP": [
+      "#000000b2"
+    ],
+    "BORDER_FAINT": [
+      "#FFFFFF12"
+    ],
+    "BORDER_SUBTLE": [
+      "#FFFFFF1C"
+    ],
+    "BORDER_STRONG": [
+      "#FFFFFF26"
+    ],
+    "REDESIGN_BUTTON_DANGER_BACKGROUND": [
+      "#7f007b"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BORDER": [
+      "#FFFFFF1A"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#000000"
+    ],
+    "STATUS_DANGER": [
+      "#7f007b"
+    ],
+    "STATUS_DANGER_BACKGROUND": [
+      "#7f007b"
+    ],
+    "TEXT_SECONDARY": [
+      "#d79dff"
+    ]
+  },
+  "rawColors": {
+    "BRAND_200": "#E787FF",
+    "BRAND_260": "#E787FF",
+    "BRAND_300": "#E787FF",
+    "BRAND_330": "#E787FF",
+    "BRAND_345": "#E787FF",
+    "BRAND_360": "#E787FF",
+    "BRAND_400": "#E787FF",
+    "BRAND_430": "#E787FF",
+    "BRAND_460": "#E787FF",
+    "BRAND_500": "#E787FF",
+    "BRAND_530": "#E787FF",
+    "BRAND_600": "#E787FF",
+    "BRAND_630": "#E787FF",
+    "BRAND_660": "#E787FF",
+    "BRAND_700": "#E787FF",
+    "PLUM_3": "#E787FF",
+    "PLUM_15": "#E787FF",
+    "PRIMARY_300": "#E787FF",
+    "PRIMARY_360": "#E787FF",
+    "PRIMARY_500": "#E787FF",
+    "PRIMARY_530": "#E787FF",
+    "BRAND_560": "#C0A1FF",
+    "PRIMARY_400": "#C0A1FF",
+    "PLUM_9": "#E787FF",
+    "PLUM_10": "#E787FF",
+    "PLUM_11": "#E787FF",
+    "PLUM_13": "#E787FF",
+    "PRIMARY_730": "#E787FF",
+    "ROLE_DEFAULT": "#E787FF",
+    "WHITE_630": "#E787FF",
+    "PLUM_17": "#F3BDFF",
+    "PLUM_20": "#F3BDFF",
+    "PLUM_24": "#F3BDFF",
+    "PLUM_25": "#F3BDFF",
+    "PRIMARY_600": "#F3BDFF",
+    "PRIMARY_DARK_700": "#F3BDFF",
+    "PRIMARY_DARK_800": "#F3BDFF",
+    "PLUM_16": "#FCABFF",
+    "PLUM_19": "#FCABFF",
+    "PLUM_21": "#FCABFF",
+    "PLUM_22": "#FCABFF",
+    "PRIMARY_460": "#FCABFF",
+    "PRIMARY_630": "#FCABFF",
+    "PRIMARY_660": "#FCABFF",
+    "PRIMARY_700": "#FCABFF",
+    "PRIMARY_DARK_600": "#FCABFF",
+    "PRIMARY_DARK_630": "#FCABFF",
+    "PRIMARY_DARK_660": "#FCABFF",
+    "BRAND_730": "#EAB8FF",
+    "PLUM_1": "#EAB8FF",
+    "PLUM_4": "#EAB8FF",
+    "PLUM_6": "#EAB8FF",
+    "PRIMARY_100": "#EAB8FF",
+    "PRIMARY_200": "#EAB8FF",
+    "PRIMARY_330": "#EAB8FF",
+    "PRIMARY_DARK_200": "#EAB8FF",
+    "WHITE_500": "#EAB8FF",
+    "BLACK_500": "#000000b2",
+    "PLUM_18": "#101012",
+    "PRIMARY_645": "#101012",
+    "PRIMARY_800": "#101012",
+    "GREEN_500": "#43b581",
+    "RED_500": "#7f007b",
+    "ORANGE_500": "#faa61a",
+    "YELLOW_500": "#faa61a"
+  },
+  "plus": {
+    "version": 0,
+    "customOverlays": true,
+    "iconpack": "deco"
+  },
+  "spec": 2
+}
